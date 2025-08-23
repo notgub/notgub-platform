@@ -4,7 +4,7 @@ name: notgub-platform-webapp
 services:
   db:
     image: postgres
-    container_name: my-postgres
+    container_name: postgres-db
     restart: always
     # set shared memory limit when using docker compose
     shm_size: 128mb
@@ -26,7 +26,7 @@ services:
 
   adminer:
     image: adminer
-    container_name: my-adminer
+    container_name: adminer-service
     restart: always
     ports:
       - 8080:8080
